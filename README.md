@@ -40,6 +40,26 @@ Hello! I'm **_Nur Riski Firdaus_**
 
 ---
 
+# 🌐 My Websites
+
+<p align="center">
+
+<a href="https://uwu.depoizon.my.id">
+<img src="https://img.shields.io/badge/Portfolio-Website-8A2BE2?style=for-the-badge&logo=google-chrome&logoColor=white">
+</a>
+
+<a href="https://ai.depoizon.my.id">
+<img src="https://img.shields.io/badge/AI%20Project-Generator-9370DB?style=for-the-badge&logo=vercel&logoColor=white">
+</a>
+
+<a href="http://mail.depoizon.my.id/">
+<img src="https://img.shields.io/badge/Temp%20Mail-Inbox-7B68EE?style=for-the-badge&logo=maildotru&logoColor=white">
+</a>
+
+</p>
+
+---
+
 # 🌐 Social Media
 
 <p align="center">
