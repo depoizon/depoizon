@@ -72,7 +72,7 @@ Hello! I'm **_Nur Riski Firdaus_**
 <img src="https://img.shields.io/badge/Instagram-uwu_depoistn-9370DB?style=for-the-badge&logo=instagram&logoColor=white">
 </a>
 
-<a href="https://www.tiktok.com/@kyyca.s">
+<a href="https://www.tiktok.com/@deps.dev">
 <img src="https://img.shields.io/badge/TikTok-kyyca.s-7B68EE?style=for-the-badge&logo=tiktok&logoColor=white">
 </a>
 
