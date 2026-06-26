@@ -73,7 +73,7 @@ Hello! I'm **_Nur Riski Firdaus_**
 </a>
 
 <a href="https://www.tiktok.com/@deps.dev">
-<img src="https://img.shields.io/badge/TikTok-kyyca.s-7B68EE?style=for-the-badge&logo=tiktok&logoColor=white">
+<img src="https://img.shields.io/badge/TikTok-deps.dev-7B68EE?style=for-the-badge&logo=tiktok&logoColor=white">
 </a>
 
 <a href="https://wa.me/6281779289202">
