@@ -117,6 +117,12 @@ hermes@depoizon:~$ ./whoami --profile
 
 ---
 
+### `06 / AI BATTLE ARENA`
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3400&pause=1000&color=FBBF24&center=true&vCenter=true&width=640&lines=✦+Designed+like+a+living+Hermes+Agent+terminal+world.;✦+Powered+by+AI+Analysis+%26+Hermes." alt="Footer Typing" />
+  <img src="./assets/ai-battle-arena.svg" alt="AI Battle Arena — Hermes vs GPT, Gemini, Codex, Antigravity & Pixel Snake" width="100%" />
+</p>
+
+<p align="center">
+  <sub><code>[ SESSION_UPTIME: CONTINUOUS · NODE: NUR_RISKI_FIRDAUS · HERMES AGENT TERMINAL ]</code></sub>
 </p>
