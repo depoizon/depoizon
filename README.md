@@ -5,8 +5,8 @@ I’m Depoizon, a web developer who builds storefronts, payment integrations, an
 [Portfolio](https://porto.depoizon.dev/) · [GitHub projects](https://github.com/depoizon?tab=repositories)
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/workbench-still.webp">
-  <img src="assets/workbench.gif" width="960" height="352" alt="Illustrated workbench with four 3D objects representing Hermes, Antigravity, Claude, and Codex">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/pixel-workbench-still.webp">
+  <img src="assets/pixel-workbench.gif" width="960" height="352" alt="Pixel-art icons for Hermes, Antigravity, Claude, and Codex floating above a dark circuit board">
 </picture>
 
 ## Selected projects
