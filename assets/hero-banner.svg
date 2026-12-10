@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 315" width="100%" height="100%">
+  <defs>
+    <linearGradient id="hb-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#04110f"/>
+      <stop offset="100%" stop-color="#020807"/>
+    </linearGradient>
+    <linearGradient id="hb-block-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="hb-scan-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fbbf24" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="hb-amber-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .hb-mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .hb-blink { animation: hbBlink 1s steps(1) infinite; }
+    .hb-pulse { animation: hbPulse 2.2s ease-in-out infinite; }
+    .hb-scanline { animation: hbScan 6.5s linear infinite; }
+    .hb-caduceus { animation: hbCaduceusGlow 3.2s ease-in-out infinite; }
+
+    @keyframes hbBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes hbPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+    @keyframes hbScan {
+      0% { transform: translateY(-35px); }
+      100% { transform: translateY(325px); }
+    }
+    @keyframes hbCaduceusGlow {
+      0%, 100% { opacity: 0.92; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <!-- Deep Dark Teal-Obsidian Hermes Canvas -->
+  <rect width="900" height="315" rx="12" fill="url(#hb-bg)"/>
+  <rect x="1" y="1" width="898" height="313" rx="11" fill="none" stroke="#1e3a36" stroke-width="1.5"/>
+
+  <!-- Top Hermes Dashboard Header Strip -->
+  <path d="M 2 12 Q 2 2 12 2 L 888 2 Q 898 2 898 12 L 898 30 L 2 30 Z" fill="#071917"/>
+  <line x1="2" y1="30" x2="898" y2="30" stroke="#1b3834" stroke-width="1"/>
+  <text x="18" y="20" class="hb-mono" font-size="11" font-weight="700" fill="#e2e8f0">HERMES AGENT</text>
+  <text x="122" y="20" class="hb-mono" font-size="10.5" fill="#5eead4">// porto.depoizon.dev</text>
+  <g transform="translate(808, 8)">
+    <rect width="74" height="15" rx="3" fill="#052e2b" stroke="#10b981" stroke-opacity="0.55"/>
+    <circle cx="11" cy="7.5" r="2.8" fill="#10b981" class="hb-pulse"/>
+    <text x="20" y="11" class="hb-mono" font-size="9" font-weight="700" fill="#34d399">live</text>
+  </g>
+
+  <!-- Retro 3D Outlined Block Title -->
+  <text x="27" y="75" class="hb-mono" font-size="38" font-weight="700" letter-spacing="2.5" fill="#78350f">NUR RISKI FIRDAUS</text>
+  <text x="24" y="72" class="hb-mono" font-size="38" font-weight="700" letter-spacing="2.5" fill="url(#hb-block-grad)" stroke="#fef08a" stroke-width="0.6">NUR RISKI FIRDAUS</text>
+
+  <!-- Subtitle -->
+  <text x="25" y="92" class="hb-mono" font-size="11" fill="#eab308">
+    ☤ AI Analysis &amp; Intelligence Terminal · Powered by Hermes Agent
+  </text>
+
+  <!-- Golden-Amber Bordered Inner Hermes Terminal Box -->
+  <rect x="24" y="104" width="852" height="172" rx="4" fill="#020707" stroke="#d97706" stroke-width="1.15"/>
+  <!-- Clean Vertical Column Divider -->
+  <line x1="226" y1="112" x2="226" y2="268" stroke="#78350f" stroke-opacity="0.55" stroke-width="1"/>
+
+  <!-- Left Column: Dotted-Matrix Caduceus Emblem & Node Info -->
+  <g transform="translate(14, 0)" class="hb-caduceus" filter="url(#hb-amber-glow)">
+    <circle cx="81.6" cy="122.0" r="1.45" fill="#f59e0b"/><circle cx="85.8" cy="122.0" r="1.45" fill="#f59e0b"/><circle cx="90.0" cy="122.0" r="1.45" fill="#f59e0b"/><circle cx="94.2" cy="122.0" r="1.45" fill="#f59e0b"/><circle cx="102.6" cy="122.0" r="1.45" fill="#f59e0b"/><circle cx="106.8" cy="122.0" r="1.45" fill="#f59e0b"/><circle cx="111.0" cy="122.0" r="1.45" fill="#f59e0b"/><circle cx="119.4" cy="122.0" r="1.45" fill="#f59e0b"/><circle cx="123.6" cy="122.0" r="1.45" fill="#f59e0b"/><circle cx="127.8" cy="122.0" r="1.45" fill="#f59e0b"/><circle cx="132.0" cy="122.0" r="1.45" fill="#f59e0b"/><circle cx="73.2" cy="126.3" r="1.45" fill="#f59e0b"/><circle cx="77.4" cy="126.3" r="1.45" fill="#f59e0b"/><circle cx="81.6" cy="126.3" r="1.45" fill="#f59e0b"/><circle cx="85.8" cy="126.3" r="1.45" fill="#f59e0b"/><circle cx="90.0" cy="126.3" r="1.45" fill="#f59e0b"/><circle cx="94.2" cy="126.3" r="1.45" fill="#f59e0b"/><circle cx="98.4" cy="126.3" r="1.45" fill="#f59e0b"/><circle cx="106.8" cy="126.3" r="1.45" fill="#f59e0b"/><circle cx="115.2" cy="126.3" r="1.45" fill="#f59e0b"/><circle cx="119.4" cy="126.3" r="1.45" fill="#f59e0b"/><circle cx="123.6" cy="126.3" r="1.45" fill="#f59e0b"/><circle cx="127.8" cy="126.3" r="1.45" fill="#f59e0b"/><circle cx="132.0" cy="126.3" r="1.45" fill="#f59e0b"/><circle cx="136.2" cy="126.3" r="1.45" fill="#f59e0b"/><circle cx="140.4" cy="126.3" r="1.45" fill="#f59e0b"/><circle cx="64.8" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="69.0" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="73.2" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="77.4" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="81.6" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="85.8" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="90.0" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="94.2" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="98.4" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="106.8" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="115.2" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="119.4" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="123.6" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="127.8" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="132.0" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="136.2" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="140.4" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="144.6" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="148.8" cy="130.6" r="1.45" fill="#f59e0b"/><circle cx="56.4" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="60.6" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="64.8" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="69.0" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="73.2" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="77.4" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="81.6" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="85.8" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="90.0" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="94.2" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="98.4" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="106.8" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="115.2" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="119.4" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="123.6" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="127.8" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="132.0" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="136.2" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="140.4" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="144.6" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="148.8" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="153.0" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="157.2" cy="134.9" r="1.45" fill="#f59e0b"/><circle cx="48.0" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="52.2" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="56.4" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="60.6" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="64.8" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="69.0" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="73.2" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="85.8" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="90.0" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="94.2" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="98.4" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="106.8" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="115.2" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="119.4" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="123.6" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="127.8" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="140.4" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="144.6" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="148.8" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="153.0" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="157.2" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="161.4" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="165.6" cy="139.2" r="1.45" fill="#f59e0b"/><circle cx="56.4" cy="143.5" r="1.45" fill="#f59e0b"/><circle cx="60.6" cy="143.5" r="1.45" fill="#f59e0b"/><circle cx="64.8" cy="143.5" r="1.45" fill="#f59e0b"/><circle cx="69.0" cy="143.5" r="1.45" fill="#f59e0b"/><circle cx="90.0" cy="143.5" r="1.45" fill="#f59e0b"/><circle cx="94.2" cy="143.5" r="1.45" fill="#f59e0b"/><circle cx="106.8" cy="143.5" r="1.45" fill="#f59e0b"/><circle cx="119.4" cy="143.5" r="1.45" fill="#f59e0b"/><circle cx="123.6" cy="143.5" r="1.45" fill="#f59e0b"/><circle cx="144.6" cy="143.5" r="1.45" fill="#f59e0b"/><circle cx="148.8" cy="143.5" r="1.45" fill="#f59e0b"/><circle cx="153.0" cy="143.5" r="1.45" fill="#f59e0b"/><circle cx="157.2" cy="143.5" r="1.45" fill="#f59e0b"/><circle cx="90.0" cy="147.8" r="1.45" fill="#fbbf24"/><circle cx="94.2" cy="147.8" r="1.45" fill="#fbbf24"/><circle cx="98.4" cy="147.8" r="1.45" fill="#fbbf24"/><circle cx="102.6" cy="147.8" r="1.45" fill="#fbbf24"/><circle cx="106.8" cy="147.8" r="1.45" fill="#fbbf24"/><circle cx="111.0" cy="147.8" r="1.45" fill="#fbbf24"/><circle cx="115.2" cy="147.8" r="1.45" fill="#fbbf24"/><circle cx="119.4" cy="147.8" r="1.45" fill="#fbbf24"/><circle cx="123.6" cy="147.8" r="1.45" fill="#fbbf24"/><circle cx="81.6" cy="152.1" r="1.45" fill="#fbbf24"/><circle cx="85.8" cy="152.1" r="1.45" fill="#fbbf24"/><circle cx="90.0" cy="152.1" r="1.45" fill="#fbbf24"/><circle cx="94.2" cy="152.1" r="1.45" fill="#fbbf24"/><circle cx="106.8" cy="152.1" r="1.45" fill="#fbbf24"/><circle cx="119.4" cy="152.1" r="1.45" fill="#fbbf24"/><circle cx="123.6" cy="152.1" r="1.45" fill="#fbbf24"/><circle cx="127.8" cy="152.1" r="1.45" fill="#fbbf24"/><circle cx="132.0" cy="152.1" r="1.45" fill="#fbbf24"/><circle cx="77.4" cy="156.4" r="1.45" fill="#fbbf24"/><circle cx="81.6" cy="156.4" r="1.45" fill="#fbbf24"/><circle cx="85.8" cy="156.4" r="1.45" fill="#fbbf24"/><circle cx="90.0" cy="156.4" r="1.45" fill="#fbbf24"/><circle cx="94.2" cy="156.4" r="1.45" fill="#fbbf24"/><circle cx="98.4" cy="156.4" r="1.45" fill="#fbbf24"/><circle cx="106.8" cy="156.4" r="1.45" fill="#fbbf24"/><circle cx="115.2" cy="156.4" r="1.45" fill="#fbbf24"/><circle cx="119.4" cy="156.4" r="1.45" fill="#fbbf24"/><circle cx="123.6" cy="156.4" r="1.45" fill="#fbbf24"/><circle cx="127.8" cy="156.4" r="1.45" fill="#fbbf24"/><circle cx="132.0" cy="156.4" r="1.45" fill="#fbbf24"/><circle cx="136.2" cy="156.4" r="1.45" fill="#fbbf24"/><circle cx="81.6" cy="160.7" r="1.45" fill="#fbbf24"/><circle cx="85.8" cy="160.7" r="1.45" fill="#fbbf24"/><circle cx="90.0" cy="160.7" r="1.45" fill="#fbbf24"/><circle cx="94.2" cy="160.7" r="1.45" fill="#fbbf24"/><circle cx="106.8" cy="160.7" r="1.45" fill="#fbbf24"/><circle cx="119.4" cy="160.7" r="1.45" fill="#fbbf24"/><circle cx="123.6" cy="160.7" r="1.45" fill="#fbbf24"/><circle cx="127.8" cy="160.7" r="1.45" fill="#fbbf24"/><circle cx="132.0" cy="160.7" r="1.45" fill="#fbbf24"/><circle cx="90.0" cy="165.0" r="1.45" fill="#fbbf24"/><circle cx="94.2" cy="165.0" r="1.45" fill="#fbbf24"/><circle cx="98.4" cy="165.0" r="1.45" fill="#fbbf24"/><circle cx="102.6" cy="165.0" r="1.45" fill="#fbbf24"/><circle cx="106.8" cy="165.0" r="1.45" fill="#fbbf24"/><circle cx="111.0" cy="165.0" r="1.45" fill="#fbbf24"/><circle cx="115.2" cy="165.0" r="1.45" fill="#fbbf24"/><circle cx="119.4" cy="165.0" r="1.45" fill="#fbbf24"/><circle cx="123.6" cy="165.0" r="1.45" fill="#fbbf24"/><circle cx="90.0" cy="169.3" r="1.45" fill="#fbbf24"/><circle cx="94.2" cy="169.3" r="1.45" fill="#fbbf24"/><circle cx="98.4" cy="169.3" r="1.45" fill="#fbbf24"/><circle cx="102.6" cy="169.3" r="1.45" fill="#fbbf24"/><circle cx="111.0" cy="169.3" r="1.45" fill="#fbbf24"/><circle cx="115.2" cy="169.3" r="1.45" fill="#fbbf24"/><circle cx="119.4" cy="169.3" r="1.45" fill="#fbbf24"/><circle cx="123.6" cy="169.3" r="1.45" fill="#fbbf24"/><circle cx="81.6" cy="173.6" r="1.45" fill="#fbbf24"/><circle cx="85.8" cy="173.6" r="1.45" fill="#fbbf24"/><circle cx="90.0" cy="173.6" r="1.45" fill="#fbbf24"/><circle cx="94.2" cy="173.6" r="1.45" fill="#fbbf24"/><circle cx="106.8" cy="173.6" r="1.45" fill="#fbbf24"/><circle cx="119.4" cy="173.6" r="1.45" fill="#fbbf24"/><circle cx="123.6" cy="173.6" r="1.45" fill="#fbbf24"/><circle cx="127.8" cy="173.6" r="1.45" fill="#fbbf24"/><circle cx="132.0" cy="173.6" r="1.45" fill="#fbbf24"/><circle cx="81.6" cy="177.9" r="1.45" fill="#ea580c"/><circle cx="85.8" cy="177.9" r="1.45" fill="#ea580c"/><circle cx="90.0" cy="177.9" r="1.45" fill="#ea580c"/><circle cx="94.2" cy="177.9" r="1.45" fill="#ea580c"/><circle cx="106.8" cy="177.9" r="1.45" fill="#ea580c"/><circle cx="119.4" cy="177.9" r="1.45" fill="#ea580c"/><circle cx="123.6" cy="177.9" r="1.45" fill="#ea580c"/><circle cx="127.8" cy="177.9" r="1.45" fill="#ea580c"/><circle cx="132.0" cy="177.9" r="1.45" fill="#ea580c"/><circle cx="90.0" cy="182.2" r="1.45" fill="#ea580c"/><circle cx="94.2" cy="182.2" r="1.45" fill="#ea580c"/><circle cx="98.4" cy="182.2" r="1.45" fill="#ea580c"/><circle cx="102.6" cy="182.2" r="1.45" fill="#ea580c"/><circle cx="111.0" cy="182.2" r="1.45" fill="#ea580c"/><circle cx="115.2" cy="182.2" r="1.45" fill="#ea580c"/><circle cx="119.4" cy="182.2" r="1.45" fill="#ea580c"/><circle cx="123.6" cy="182.2" r="1.45" fill="#ea580c"/><circle cx="90.0" cy="186.5" r="1.45" fill="#ea580c"/><circle cx="94.2" cy="186.5" r="1.45" fill="#ea580c"/><circle cx="98.4" cy="186.5" r="1.45" fill="#ea580c"/><circle cx="102.6" cy="186.5" r="1.45" fill="#ea580c"/><circle cx="111.0" cy="186.5" r="1.45" fill="#ea580c"/><circle cx="115.2" cy="186.5" r="1.45" fill="#ea580c"/><circle cx="119.4" cy="186.5" r="1.45" fill="#ea580c"/><circle cx="123.6" cy="186.5" r="1.45" fill="#ea580c"/><circle cx="85.8" cy="190.8" r="1.45" fill="#ea580c"/><circle cx="90.0" cy="190.8" r="1.45" fill="#ea580c"/><circle cx="94.2" cy="190.8" r="1.45" fill="#ea580c"/><circle cx="98.4" cy="190.8" r="1.45" fill="#ea580c"/><circle cx="106.8" cy="190.8" r="1.45" fill="#ea580c"/><circle cx="115.2" cy="190.8" r="1.45" fill="#ea580c"/><circle cx="119.4" cy="190.8" r="1.45" fill="#ea580c"/><circle cx="123.6" cy="190.8" r="1.45" fill="#ea580c"/><circle cx="127.8" cy="190.8" r="1.45" fill="#ea580c"/><circle cx="85.8" cy="195.1" r="1.45" fill="#ea580c"/><circle cx="90.0" cy="195.1" r="1.45" fill="#ea580c"/><circle cx="94.2" cy="195.1" r="1.45" fill="#ea580c"/><circle cx="98.4" cy="195.1" r="1.45" fill="#ea580c"/><circle cx="106.8" cy="195.1" r="1.45" fill="#ea580c"/><circle cx="115.2" cy="195.1" r="1.45" fill="#ea580c"/><circle cx="119.4" cy="195.1" r="1.45" fill="#ea580c"/><circle cx="123.6" cy="195.1" r="1.45" fill="#ea580c"/><circle cx="127.8" cy="195.1" r="1.45" fill="#ea580c"/><circle cx="90.0" cy="199.4" r="1.45" fill="#ea580c"/><circle cx="94.2" cy="199.4" r="1.45" fill="#ea580c"/><circle cx="98.4" cy="199.4" r="1.45" fill="#ea580c"/><circle cx="102.6" cy="199.4" r="1.45" fill="#ea580c"/><circle cx="111.0" cy="199.4" r="1.45" fill="#ea580c"/><circle cx="115.2" cy="199.4" r="1.45" fill="#ea580c"/><circle cx="119.4" cy="199.4" r="1.45" fill="#ea580c"/><circle cx="123.6" cy="199.4" r="1.45" fill="#ea580c"/><circle cx="94.2" cy="203.7" r="1.45" fill="#ea580c"/><circle cx="98.4" cy="203.7" r="1.45" fill="#ea580c"/><circle cx="102.6" cy="203.7" r="1.45" fill="#ea580c"/><circle cx="106.8" cy="203.7" r="1.45" fill="#ea580c"/><circle cx="111.0" cy="203.7" r="1.45" fill="#ea580c"/><circle cx="115.2" cy="203.7" r="1.45" fill="#ea580c"/><circle cx="119.4" cy="203.7" r="1.45" fill="#ea580c"/><circle cx="98.4" cy="208.0" r="1.45" fill="#ea580c"/><circle cx="102.6" cy="208.0" r="1.45" fill="#ea580c"/><circle cx="106.8" cy="208.0" r="1.45" fill="#ea580c"/><circle cx="111.0" cy="208.0" r="1.45" fill="#ea580c"/><circle cx="115.2" cy="208.0" r="1.45" fill="#ea580c"/><circle cx="102.6" cy="212.3" r="1.45" fill="#ea580c"/><circle cx="106.8" cy="212.3" r="1.45" fill="#ea580c"/><circle cx="111.0" cy="212.3" r="1.45" fill="#ea580c"/><circle cx="106.8" cy="216.6" r="1.45" fill="#ea580c"/>
+  </g>
+  <text x="42" y="238" class="hb-mono" font-size="10" fill="#fbbf24">hermes-agent <tspan fill="#eab308">· daily</tspan></text>
+  <text x="42" y="251" class="hb-mono" font-size="9.5" fill="#ca8a04">node: porto.depoizon.dev</text>
+  <text x="42" y="264" class="hb-mono" font-size="9.5" fill="#ca8a04">region: <tspan fill="#fde047">Indonesia</tspan></text>
+
+  <!-- Right Column: Nur Riski Firdaus Real Personal & Contact Telemetry -->
+  <text x="244" y="125" class="hb-mono" font-size="11" font-weight="700" fill="#facc15">▾ Identity &amp; Contact Node</text>
+  <text x="860" y="125" text-anchor="end" class="hb-mono" font-size="10" fill="#ca8a04">[VERIFIED_PROFILE]</text>
+
+  <text x="244" y="145" class="hb-mono" font-size="10.5" fill="#eab308">Full Name    : <tspan fill="#fef9c3" font-weight="700">Nur Riski Firdaus</tspan></text>
+  <text x="244" y="162" class="hb-mono" font-size="10.5" fill="#eab308">Location     : <tspan fill="#fde68a">Indonesia</tspan></text>
+  <text x="244" y="179" class="hb-mono" font-size="10.5" fill="#eab308">Email Domain : <tspan fill="#fde68a">email.depoizon.dev</tspan></text>
+  <text x="244" y="196" class="hb-mono" font-size="10.5" fill="#eab308">Portfolio    : <tspan fill="#5eead4">porto.depoizon.dev</tspan> <tspan fill="#78350f">|</tspan> <tspan fill="#5eead4">marilang.com</tspan> <tspan fill="#78350f">|</tspan> <tspan fill="#5eead4">depaica.com</tspan></text>
+  <text x="244" y="213" class="hb-mono" font-size="10.5" fill="#eab308">LinkedIn     : <tspan fill="#fde68a">linkedin.com/in/nur-riski-firdaus-b87440409</tspan></text>
+  <text x="244" y="230" class="hb-mono" font-size="10.5" fill="#eab308">Socials      : <tspan fill="#fde68a">IG @uwu_depoistn</tspan> <tspan fill="#78350f">|</tspan> <tspan fill="#fde68a">TikTok @deps.dev</tspan></text>
+  <text x="244" y="247" class="hb-mono" font-size="10.5" fill="#eab308">AI Focus     : <tspan fill="#facc15">AI Analysis · Hermes · Claude · Gemini · Codex</tspan></text>
+  <text x="244" y="264" class="hb-mono" font-size="10" fill="#ca8a04">Core Stack   : <tspan fill="#fde68a">C, C++, Python, Java, HTML, CSS, JS, Three.js, TS, PHP, MySQL, Ubuntu</tspan></text>
+
+  <!-- Bottom Live Prompt Bar matching Hermes Agent Footer -->
+  <text x="26" y="292" class="hb-mono" font-size="10" fill="#34d399">- ready <tspan fill="#52525b">|</tspan> <tspan fill="#eab308">hermes-gemini</tspan> <tspan fill="#52525b">|</tspan> <tspan fill="#facc15">Nur Riski Firdaus</tspan> <tspan fill="#52525b">|</tspan> <tspan fill="#5eead4">AI Analysis Mode</tspan></text>
+  <text x="874" y="292" text-anchor="end" class="hb-mono" font-size="10" fill="#ca8a04">~</text>
+
+  <text x="26" y="306" class="hb-mono" font-size="10.5" fill="#fbbf24">&gt;</text>
+  <rect x="37" y="296" width="7.5" height="12" fill="#facc15" class="hb-blink"/>
+  <text x="48" y="306" class="hb-mono" font-size="10.5" fill="#ca8a04">Try "analyze neural architecture"</text>
+
+  <!-- Continuous CRT Scanline Sweep -->
+  <rect x="0" y="0" width="900" height="32" fill="url(#hb-scan-grad)" class="hb-scanline"/>
+</svg>
